@@ -8,6 +8,16 @@ if ! command -v vim >/dev/null 2>&1; then
     exit 0
 fi
 
+# 按 vim 的查找顺序定位生效的 vimrc
+for VIMRC in "${XDG_CONFIG_HOME:-$HOME/.config}/vim/vimrc" "$HOME/.vim/vimrc" "$HOME/.vimrc"; do
+    [[ -f "$VIMRC" ]] && break
+done
+
+if [[ ! -f "$VIMRC" ]] || ! grep -q 'plug#begin' "$VIMRC"; then
+    echo "当前 vimrc 未使用 vim-plug，跳过。"
+    exit 0
+fi
+
 VIM_AUTOLOAD_DIR="${XDG_DATA_HOME:-$HOME/.vim/autoload}"
 VIM_PLUG_FILE="$VIM_AUTOLOAD_DIR/plug.vim"
 

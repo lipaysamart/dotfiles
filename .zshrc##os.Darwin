@@ -46,3 +46,7 @@ fi
 if [[ -f ~/.pi/agent/env ]]; then
     source ~/.pi/agent/env
 fi
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/ethan.l/.local/bin:$PATH"
