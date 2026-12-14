@@ -51,7 +51,7 @@
     "~/home-repo/.agents/skills"
   ],
   "prompts": [
-    "~/.agents/commands"
+    "~/home-repo/.agents/commands"
   ],
   "compaction": {
     "enabled": true,
