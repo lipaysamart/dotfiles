@@ -29,6 +29,8 @@ alias ..="cd .."
 alias ...="cd ../.."
 alias k=/usr/local/bin/kubectl
 alias tf=/usr/bin/terraform
+alias home="cd ~/home-repo"
+alias pih="cd ~/home-repo && pi"
 
 # FNM
 FNM_PATH="$HOME/.local/share/fnm"

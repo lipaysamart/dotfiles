@@ -32,6 +32,8 @@ alias ...="cd ../.."
 alias tf="/opt/homebrew/bin/terraform"
 alias k="/opt/homebrew/bin/kubectl"
 alias pi='nocorrect pi'
+alias home="cd ~/home-repo"
+alias pih="cd ~/home-repo && pi"
 
 ulimit -n unlimited
 
