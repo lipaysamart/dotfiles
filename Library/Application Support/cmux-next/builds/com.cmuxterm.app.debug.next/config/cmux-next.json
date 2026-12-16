@@ -1,0 +1,81 @@
+{
+  "terminal": {
+    "fontFamily": "JetBrainsMono Nerd Font Mono"
+  },
+  "appearance": {
+    "backgroundRecents": [
+      "dahl-dresden-moonlight",
+      "whistler-falling-rocket",
+      "none",
+      "grimshaw-silver-moonlight"
+    ],
+    "appFont": "JetBrainsMono Nerd Font Mono",
+    "density": "comfortable",
+    "background": "friedrich-monk-by-the-sea",
+    "backgroundOpacity": 0.75,
+    "backgroundBlur": "none",
+    "fontSmoothing": "antialiased",
+    "borders": "none",
+    "theme": "light:Apple System Colors Light,dark:Adventure"
+  },
+  "window": {
+    "settingsPresentation": "page"
+  },
+  "app": {
+    "quitBehavior": "end-keep-layout",
+    "keyStyle": "vim",
+    "language": "zh-Hans"
+  },
+  "announcements": {
+    "fetch": false
+  },
+  "browser": {
+    "omnibar": {
+      "remoteSuggestions": false
+    },
+    "enabled": false
+  },
+  "tabs": {
+    "shellIconTheme": "machine"
+  },
+  "layout": {
+    "newPanePlacement": "split"
+  },
+  "agentPane": {
+    "composerLook": "studio",
+    "spellChecking": true,
+    "composerVimKeys": true,
+    "display": {
+      "finishSound": true
+    }
+  },
+  "editor": {
+    "vimMode": false,
+    "default": "zed",
+    "importFrom": "none",
+    "minimap": {
+      "enabled": true
+    },
+    "wordWrap": "bounded"
+  },
+  "diff": {
+    "layout": "split",
+    "wordWrap": true,
+    "hideWhitespace": true
+  },
+  "agents": {
+    "trust": {
+      "autoTrust": true
+    }
+  },
+  "files": {
+    "textEditor": "com.deeix.winc"
+  },
+  "computerUse": {
+    "mode": "approvedApps"
+  },
+  "updates": {
+    "channel": "dev",
+    "automatic": "notify"
+  }
+}

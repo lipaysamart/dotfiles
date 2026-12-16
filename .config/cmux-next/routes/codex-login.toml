@@ -1,0 +1,6 @@
+# cmux-credential-instance: d2fd7027-87ce-4bb4-a881-afd24a3165dd
+name = "ChatGPT (Codex CLI login)"
+kind = "direct-subscription"
+families = ["codex"]
+notes = "built in: the Codex CLI's own signed-in login"
+disabled = true
