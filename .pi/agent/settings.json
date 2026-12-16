@@ -30,13 +30,12 @@
     }
   },
   "packages": [
-    "pi-skills",
     "npm:pi-subagents@0.90.0",
     "npm:pi-web-access@0.48.0",
-    "npm:pi-intercom@0.18.1",
+    "npm:pi-intercom@0.19.0",
     "npm:pi-powerline-footer@0.22.0",
-    "npm:@juicesharp/rpiv-ask-user-question@2.12.0",
-    "npm:@juicesharp/rpiv-todo@2.12.0",
+    "npm:@juicesharp/rpiv-ask-user-question@2.16.0",
+    "npm:@juicesharp/rpiv-todo@2.16.0",
     "npm:pi-prompt-template-model@0.12.3",
     "npm:pi-side-chat@0.4.0",
     "npm:pi-antigravity"
@@ -87,11 +86,6 @@
   "theme": "dark",
   "hideThinkingBlock": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-subagents@0.76.0\",\"scope\":\"user\"}": "0.76.0",
-    "{\"source\":\"npm:pi-web-access@0.36.0\",\"scope\":\"user\"}": "0.36.0",
-    "{\"source\":\"npm:pi-powerline-footer@0.17.1\",\"scope\":\"user\"}": "0.17.1",
-    "{\"source\":\"npm:pi-prompt-template-model@0.12.0\",\"scope\":\"user\"}": "0.12.0",
-    "{\"source\":\"npm:pi-side-chat@0.1.4\",\"scope\":\"user\"}": "0.1.4",
     "{\"source\":\"npm:pi-subagents@0.90.0\",\"scope\":\"user\"}": "0.90.0",
     "{\"source\":\"npm:pi-web-access@0.48.0\",\"scope\":\"user\"}": "0.48.0",
     "{\"source\":\"npm:pi-powerline-footer@0.22.0\",\"scope\":\"user\"}": "0.22.0",
