@@ -39,7 +39,7 @@
     "npm:@juicesharp/rpiv-todo@2.12.0",
     "npm:pi-prompt-template-model@0.12.3",
     "npm:pi-side-chat@0.4.0",
-    "npm:pi-antigravity-acp-provider"
+    "npm:pi-antigravity"
   ],
   "enableSkillCommands": true,
   "retry": {
@@ -77,13 +77,12 @@
   "workingVibeModel": "opencode-go/deepseek-v4.1-flash:max",
   "workingVibePrompt": "Generate a {theme} loading message for: {task}",
   "enabledModels": [
-    "metis/metis-coder-flash",
     "opencode-go/glm-5.3-flash",
     "opencode-go/deepseek-v4.1-flash",
     "opencode-go/glm-5.3",
-    "opencode-go/qwen3.8-flash",
-    "antigravity-acp/gemini-4-neon",
-    "antigravity-acp/gemini-4-carbon"
+    "antigravity/gemini-4-neon",
+    "antigravity/gemini-4-carbon",
+    "antigravity/claude-opus-5-5"
   ],
   "theme": "dark",
   "hideThinkingBlock": true,

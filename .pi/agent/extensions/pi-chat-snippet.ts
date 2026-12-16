@@ -21,52 +21,6 @@ import { homedir } from "node:os";
 import path from "node:path";
 import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 
-// ── 提示音 (与 pi-ringing.ts 一致的节流/播放逻辑) ──
-
-import { spawn } from "node:child_process";
-import { existsSync } from "node:fs";
-
-let lastPlayTime = 0;
-const THROTTLE_MS = 3000;
-const SOUND_DIR = path.join(homedir(), ".pi/sounds/warcraft3");
-
-function canPlaySound(): boolean {
-  const now = Date.now();
-  if (now - lastPlayTime < THROTTLE_MS) return false;
-  lastPlayTime = now;
-  return true;
-}
-
-function playSound(filename: string): void {
-  if (process.env.PI_SUBAGENT_CHILD === "1") return;
-  if (!canPlaySound()) return;
-
-  if (process.platform !== "darwin") return;
-
-  const fullPath = path.join(SOUND_DIR, filename);
-  if (!existsSync(fullPath)) return;
-
-  const proc = spawn("afplay", ["-v", "0.5", fullPath], {
-    detached: true,
-    stdio: "ignore",
-  });
-  proc.unref();
-}
-
-function playBlockingSound(): void {
-  const sounds = ["PeonWhat2.wav", "PeonWhat3.wav"];
-  playSound(sounds[Math.floor(Math.random() * sounds.length)]);
-}
-
-function playEditorSound(): void {
-  playSound("PeonReady1.wav");
-}
-
-function playConfirmedSound(): void {
-  const sounds = ["PeonWorkComplete.wav", "PeonYes1.wav"];
-  playSound(sounds[Math.floor(Math.random() * sounds.length)]);
-} 
-
 const SNIPPET_DIR = path.join(homedir(), ".pi", "chat-snippet");
 
 // ── 纯函数：文件系统操作 ──
@@ -136,7 +90,6 @@ async function handleSelect(ctx: ExtensionCommandContext): Promise<void> {
     ? [`📋 Insert snippet (${names.length})`, "✏️ Create / edit snippet", "📄 List all snippets"]
     : ["✏️ Create / edit snippet", "📄 List all snippets"];
 
-  playBlockingSound();
   const action = await ctx.ui.select("chat-snippet", menuItems);
   if (action === undefined) return; // cancelled
 
@@ -150,7 +103,6 @@ async function handleSelect(ctx: ExtensionCommandContext): Promise<void> {
 
   // "✏️ Create / edit snippet" — second item (or first when no snippets)
   if (action.startsWith("✏️")) {
-    playBlockingSound();
     const name = await ctx.ui.input("Snippet name (letters, digits, hyphens, underscores)");
     if (name === undefined) return;
     await handleAdd(name, ctx);
@@ -158,7 +110,6 @@ async function handleSelect(ctx: ExtensionCommandContext): Promise<void> {
   }
 
   // "📋 Insert snippet" — first item (only present when hasSnippets)
-  playBlockingSound();
   const choice = await ctx.ui.select("Pick a snippet", names);
   if (choice === undefined) return;
   await handleInsert(choice, ctx);
@@ -181,12 +132,10 @@ async function handleAdd(name: string, ctx: ExtensionCommandContext): Promise<vo
   } catch {
     // snippet doesn't exist → create mode
   }
-  playEditorSound();
   const content = await ctx.ui.editor(`Edit snippet: ${name}`, prefill);
   if (content === undefined) return; // cancelled
   await writeSnippet(name, content);
   ctx.ui.notify(`Saved snippet "${name}"`, "info");
-  playConfirmedSound();
 }
 
 // ── 参数解析 ──
@@ -253,7 +202,6 @@ export default function (pi: ExtensionAPI) {
       // Handle bare subcommands with no name: prompt interactively
       const trimmed = args.trim();
       if (trimmed === "add") {
-        playBlockingSound();
         const name = await ctx.ui.input("Snippet name (letters, digits, hyphens, underscores)");
         if (name === undefined) return;
         return await handleAdd(name, ctx);
@@ -264,7 +212,6 @@ export default function (pi: ExtensionAPI) {
           ctx.ui.notify("No snippets\nCreate .md files in ~/.pi/chat-snippet/", "info");
           return;
         }
-        playBlockingSound();
         const choice = await ctx.ui.select("Pick a snippet", names);
         if (choice === undefined) return;
         return await handleInsert(choice, ctx);

@@ -1,4 +1,7 @@
 # Zsh Configure
+export LANG=en_US.UTF-8
+export LC_CTYPE=en_US.UTF-8
+
 HISTFILE=~/.zsh_history
 HISTSIZE=10000
 SAVEHIST=10000
@@ -46,7 +49,3 @@ fi
 if [[ -f ~/.pi/agent/env ]]; then
     source ~/.pi/agent/env
 fi
-
-
-# Added by Antigravity CLI installer
-export PATH="/Users/ethan.l/.local/bin:$PATH"
