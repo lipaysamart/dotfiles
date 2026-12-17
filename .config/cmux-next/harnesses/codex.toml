@@ -1,0 +1,30 @@
+# Codex through `codex app-server` (in-process bridge), with env injected for
+# the opencode-go model provider.
+schema = 1
+id = "codex"
+name = "Codex"
+icon = "openai"
+family = "codex"
+protocol = "acp"
+command = "codex"
+args = ["app-server"]
+
+[capabilities]
+effort = ["low", "medium", "high", "xhigh", "max"]
+fast = true
+permission_modes = true
+resume = true
+
+[auth]
+login = "codex login"
+docs = "https://developers.openai.com/codex/cli"
+
+[sessions]
+adapter = "codex"
+roots = ["${CODEX_HOME:-~/.codex}/sessions"]
+[sessions.resume]
+argv = ["codex", "resume", "{id}"]
+cwd = "{cwd}"
+
+[env]
+OPENCODE_API_KEY = { keychain = "cmux-harness/codex/OPENCODE_API_KEY" }
