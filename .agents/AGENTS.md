@@ -74,6 +74,15 @@ For multi-step tasks, state a brief plan:
 
 Strong success criteria let you loop independently. Weak criteria ("make it work") require constant clarification.
 
+## pstack Subagent Tool Mapping
+
+When `pstack` skills (`/swarm`, `/poteto-mode`, `/arena`, `/council`) ask for parallel `Task` / `Agent` subagents:
+
+1. Use the `subagent` tool (`agent: "worker"` or `"reviewer"`) instead of `Task` / `Agent`.
+2. Emit independent `subagent` calls in a single assistant turn.
+3. pstack role names (e.g. `comment-sicko`, `diff-slayer`) are not registered in Pi — read the role file from the skill's `references/` and embed it in the `task` prompt.
+4. For parallel coding tasks, assign each `subagent` non-overlapping target files.
+
 # Troubleshooting
 
 ## Network timeout
