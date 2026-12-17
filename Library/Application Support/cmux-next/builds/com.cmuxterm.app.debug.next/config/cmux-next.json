@@ -42,7 +42,6 @@
     "newPanePlacement": "split"
   },
   "agentPane": {
-    "composerLook": "studio",
     "spellChecking": true,
     "composerVimKeys": true,
     "display": {
