@@ -44,11 +44,6 @@
 
     ]
   },
-  "customCommands" : {
-    "trustedDirectories" : [
-
-    ]
-  },
   "notifications" : {
     "command" : "",
     "customSoundFilePath" : "",
@@ -112,7 +107,7 @@
       "toggleFullScreen" : "cmd+ctrl+f",
       "toggleReactGrab" : "cmd+shift+g",
       "toggleSidebar" : "cmd+b",
-      "toggleSplitZoom" : "cmd+shift+\r",
+      "toggleSplitZoom" : "cmd+shift+return",
       "toggleTerminalCopyMode" : "cmd+shift+m",
       "triggerFlash" : "cmd+shift+h",
       "useSelectionForFind" : "cmd+e"
@@ -121,6 +116,7 @@
   },
   "sidebar" : {
     "branchLayout" : "vertical",
+    "fontSize" : 13.5,
     "hideAllDetails" : false,
     "openPortLinksInCmuxBrowser" : true,
     "openPullRequestLinksInCmuxBrowser" : true,
@@ -162,5 +158,9 @@
     "indicatorStyle" : "leftRail",
     "notificationBadgeColor" : null,
     "selectionColor" : null
+  },
+  "sleepyMode": {
+    "theme": "cmux",
+    "glow": "black"
   }
 }
