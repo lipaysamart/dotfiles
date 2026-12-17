@@ -1,0 +1,21 @@
+# Pi through the pi-acp adapter: pi-acp (it starts `pi --mode rpc`).
+schema = 1
+id = "pi"
+name = "Pi"
+icon = "pi"
+protocol = "acp"
+command = "pi-acp"
+
+[capabilities]
+resume = true
+
+[auth]
+docs = "https://github.com/earendil-works/pi"
+
+[sessions]
+adapter = "pi"
+[sessions.resume]
+adopt = true
+
+[env]
+OPENCODE_GO_API_KEY = { keychain = "cmux-harness/pi/OPENCODE_GO_API_KEY" }
