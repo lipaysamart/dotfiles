@@ -18,4 +18,4 @@ adapter = "pi"
 adopt = true
 
 [env]
-OPENCODE_GO_API_KEY = { keychain = "cmux-harness/pi/OPENCODE_GO_API_KEY" }
+OPENCODE_API_KEY = { keychain = "cmux-harness/pi/OPENCODE_API_KEY" }
