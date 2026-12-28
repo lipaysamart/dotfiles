@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "defaultProvider": "opencode-go",
   "defaultModel": "deepseek-v4.1-flash",
   "subagents": {
@@ -37,8 +37,7 @@
     "npm:@juicesharp/rpiv-ask-user-question@2.16.0",
     "npm:@juicesharp/rpiv-todo@2.16.0",
     "npm:pi-prompt-template-model@0.12.3",
-    "npm:pi-side-chat@0.4.0",
-    "npm:pi-antigravity"
+    "npm:pi-side-chat@0.4.0"
   ],
   "enableSkillCommands": true,
   "retry": {
@@ -79,9 +78,7 @@
     "opencode-go/glm-5.3-flash",
     "opencode-go/deepseek-v4.1-flash",
     "opencode-go/glm-5.3",
-    "antigravity/gemini-4-neon",
-    "antigravity/gemini-4-carbon",
-    "antigravity/claude-opus-5-5"
+    "opencode-go/kimi-k3.2-flash"
   ],
   "theme": "dark",
   "hideThinkingBlock": true,

@@ -6,8 +6,8 @@ feature, refactoring: opencode-go/deepseek-v4.1-flash:max
 bug-fix: opencode-go/deepseek-v4.1-flash:max
 perf-issue: opencode-go/deepseek-v4.1-flash:max
 hillclimb: opencode-go/deepseek-v4.1-flash:max
-judgment and prose: antigravity/gemini-4-neon:high
+judgment and prose: opencode-go/glm-5.3:max
 arena runners: opencode-go/deepseek-v4.1-flash:max, opencode-go/glm-5.3-flash:max, opencode-go/glm-5.3:max
-arena cross-judge pool: antigravity/gemini-4-neon:high, opencode-go/glm-5.3:max
+arena cross-judge pool: opencode-go/glm-5.3:max
 swarm workers: opencode-go/glm-5.3-flash:max
 interrogate reviewers: opencode-go/deepseek-v4.1-flash:max, opencode-go/glm-5.3-flash:max, opencode-go/glm-5.3:max
