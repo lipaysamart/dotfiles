@@ -37,7 +37,8 @@
     "npm:@juicesharp/rpiv-ask-user-question@2.16.0",
     "npm:@juicesharp/rpiv-todo@2.16.0",
     "npm:pi-prompt-template-model@0.12.3",
-    "npm:pi-side-chat@0.4.0"
+    "npm:pi-side-chat@0.4.0",
+    "npm:pi-antigravity"
   ],
   "enableSkillCommands": true,
   "retry": {
@@ -78,7 +79,9 @@
     "opencode-go/glm-5.3-flash",
     "opencode-go/deepseek-v4.1-flash",
     "opencode-go/glm-5.3",
-    "opencode-go/kimi-k3.2-flash"
+    "opencode-go/kimi-k3.2-flash",
+    "antigravity/gemini-4-neon",
+    "antigravity/gemini-4-carbon"
   ],
   "theme": "dark",
   "hideThinkingBlock": true,
